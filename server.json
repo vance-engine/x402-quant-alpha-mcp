@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.x402router/quant-alpha",
+  "title": "x402 Quant-Alpha MCP \u2014 Stoikov L2 OFI, Carry & Macro Odds",
+  "description": "GS-Quant EWMA regime, Stoikov L2 OFI, Hyperliquid 1.0x carry/squeezes, Polymarket macro odds.",
+  "version": "1.1.0",
+  "websiteUrl": "https://x402router.com",
+  "repository": {
+    "url": "https://github.com/vance-engine/x402-quant-alpha-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://x402router.com/mcp/quant-alpha"
+    }
+  ]
+}

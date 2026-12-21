@@ -1,0 +1,25 @@
+{
+  "name": "x402-quant-alpha-mcp",
+  "version": "1.1.0",
+  "description": "GS-Quant EWMA regime, Stoikov L2 OFI, Hyperliquid 1.0x carry/squeezes, Polymarket macro odds.",
+  "license": "MIT",
+  "type": "module",
+  "mcpName": "com.x402router/quant-alpha",
+  "bin": {
+    "x402-quant-alpha-mcp": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vance-engine/x402-quant-alpha-mcp.git"
+  },
+  "homepage": "https://x402router.com"
+}
